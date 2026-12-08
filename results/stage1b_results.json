@@ -1,0 +1,98 @@
+{
+  "part": "1b",
+  "seed": 0,
+  "device": "cpu",
+  "lr_sweep": [
+    {
+      "lr": 0.0001,
+      "val_accuracy": 0.8289,
+      "epochs": 5
+    },
+    {
+      "lr": 0.001,
+      "val_accuracy": 0.8744,
+      "epochs": 5
+    },
+    {
+      "lr": 0.01,
+      "val_accuracy": 0.8664,
+      "epochs": 5
+    }
+  ],
+  "best_learning_rate": 0.001,
+  "final_validation_accuracy": 0.8801,
+  "test_accuracy": 0.8763,
+  "num_parameters": 109386,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.001,
+      "train_loss": 0.6557627554287386,
+      "val_accuracy": 0.829,
+      "seconds": 7.065279960632324
+    },
+    {
+      "epoch": 2,
+      "lr": 0.001,
+      "train_loss": 0.42680526423789655,
+      "val_accuracy": 0.8499,
+      "seconds": 7.214409351348877
+    },
+    {
+      "epoch": 3,
+      "lr": 0.001,
+      "train_loss": 0.38461525288536724,
+      "val_accuracy": 0.8618,
+      "seconds": 7.140312194824219
+    },
+    {
+      "epoch": 4,
+      "lr": 0.001,
+      "train_loss": 0.3573878978753029,
+      "val_accuracy": 0.8559,
+      "seconds": 7.216358423233032
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001,
+      "train_loss": 0.33493309374660485,
+      "val_accuracy": 0.8744,
+      "seconds": 6.99563193321228
+    },
+    {
+      "epoch": 6,
+      "lr": 0.001,
+      "train_loss": 0.3196300733501039,
+      "val_accuracy": 0.8741,
+      "seconds": 7.208779335021973
+    },
+    {
+      "epoch": 7,
+      "lr": 0.001,
+      "train_loss": 0.3037704404662637,
+      "val_accuracy": 0.8751,
+      "seconds": 7.00106954574585
+    },
+    {
+      "epoch": 8,
+      "lr": 0.001,
+      "train_loss": 0.29450130134897157,
+      "val_accuracy": 0.8783,
+      "seconds": 7.140417575836182
+    },
+    {
+      "epoch": 9,
+      "lr": 0.001,
+      "train_loss": 0.2795467601560266,
+      "val_accuracy": 0.8871,
+      "seconds": 6.982650518417358
+    },
+    {
+      "epoch": 10,
+      "lr": 0.001,
+      "train_loss": 0.27232577575518346,
+      "val_accuracy": 0.8801,
+      "seconds": 7.197046756744385
+    }
+  ]
+}

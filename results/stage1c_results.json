@@ -1,0 +1,272 @@
+{
+  "part": "1c",
+  "seed_train": 0,
+  "seed_split": 1,
+  "device": "cpu",
+  "diagnosis": {
+    "recall": [
+      0.8922155688622755,
+      0.9601518026565465,
+      0.8298319327731093,
+      0.8745173745173745,
+      0.790224032586558,
+      0.9554263565891473,
+      0.6660117878192534,
+      0.9771784232365145,
+      0.9432773109243697,
+      0.9186507936507936
+    ],
+    "recall_by_class": {
+      "T-shirt/top": 0.8922155688622755,
+      "Trouser": 0.9601518026565465,
+      "Pullover": 0.8298319327731093,
+      "Dress": 0.8745173745173745,
+      "Coat": 0.790224032586558,
+      "Sandal": 0.9554263565891473,
+      "Shirt": 0.6660117878192534,
+      "Sneaker": 0.9771784232365145,
+      "Bag": 0.9432773109243697,
+      "Ankle boot": 0.9186507936507936
+    },
+    "weakest_class": 6,
+    "weakest_class_name": "Shirt",
+    "most_confused_with": 0,
+    "most_confused_with_name": "T-shirt/top",
+    "confusion_matrix": [
+      [
+        447,
+        0,
+        16,
+        8,
+        0,
+        0,
+        29,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        506,
+        1,
+        17,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        395,
+        3,
+        39,
+        1,
+        30,
+        0,
+        1,
+        0
+      ],
+      [
+        19,
+        0,
+        7,
+        453,
+        26,
+        0,
+        13,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        54,
+        8,
+        388,
+        0,
+        40,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        493,
+        0,
+        17,
+        2,
+        4
+      ],
+      [
+        62,
+        0,
+        60,
+        13,
+        31,
+        1,
+        339,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        471,
+        0,
+        3
+      ],
+      [
+        6,
+        1,
+        4,
+        0,
+        4,
+        1,
+        9,
+        2,
+        449,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        32,
+        0,
+        463
+      ]
+    ]
+  },
+  "weakest_class": 6,
+  "weakest_class_name": "Shirt",
+  "most_confused_with": 0,
+  "most_confused_with_name": "T-shirt/top",
+  "base_dev": {
+    "overall_accuracy": 0.8808,
+    "recall_c": 0.6660117878192534,
+    "precision_c": 0.7337662337662337,
+    "accuracy_other": 0.9051436205744823
+  },
+  "base_holdout": {
+    "overall_accuracy": 0.8794,
+    "recall_c": 0.6411764705882353,
+    "precision_c": 0.7414965986394558,
+    "accuracy_other": 0.9064587973273942
+  },
+  "edit_A": {
+    "grid": [
+      {
+        "overall_accuracy": 0.8796,
+        "recall_c": 0.7053045186640472,
+        "precision_c": 0.6984435797665369,
+        "accuracy_other": 0.899354264083723,
+        "strength": 0.25
+      },
+      {
+        "overall_accuracy": 0.8792,
+        "recall_c": 0.7485265225933202,
+        "precision_c": 0.6603119584055459,
+        "accuracy_other": 0.8940102427076375,
+        "strength": 0.5
+      },
+      {
+        "overall_accuracy": 0.8698,
+        "recall_c": 0.8074656188605108,
+        "precision_c": 0.5796897038081805,
+        "accuracy_other": 0.8768648407926966,
+        "strength": 1.0
+      },
+      {
+        "overall_accuracy": 0.8444,
+        "recall_c": 0.9135559921414538,
+        "precision_c": 0.4706477732793522,
+        "accuracy_other": 0.8365620129147183,
+        "strength": 2.0
+      }
+    ],
+    "best_strength": 0.25,
+    "best_dev_accuracy": 0.8796,
+    "holdout_accuracy": 0.88,
+    "holdout_recall_c": 0.6882352941176471,
+    "holdout_precision_c": 0.6992031872509961,
+    "holdout_accuracy_other": 0.9017817371937639,
+    "bootstrap": {
+      "base_accuracy": 0.8794,
+      "edited_accuracy": 0.88,
+      "gain": 0.0006000000000000449,
+      "ci_low": -0.0020000000000000018,
+      "ci_high": 0.0031999999999999806,
+      "ci_includes_zero": true,
+      "n_resamples": 2000,
+      "p_value": 0.6835
+    },
+    "numbers_changed": 1
+  },
+  "edit_B": {
+    "grid": [
+      {
+        "overall_accuracy": 0.8758,
+        "recall_c": 0.6129666011787819,
+        "precision_c": 0.75,
+        "accuracy_other": 0.9055889556891561,
+        "strength": 0.05
+      },
+      {
+        "overall_accuracy": 0.8732,
+        "recall_c": 0.5834970530451866,
+        "precision_c": 0.7595907928388747,
+        "accuracy_other": 0.9060342908038299,
+        "strength": 0.1
+      },
+      {
+        "overall_accuracy": 0.8678,
+        "recall_c": 0.5402750491159135,
+        "precision_c": 0.7534246575342466,
+        "accuracy_other": 0.9049209530171454,
+        "strength": 0.2
+      },
+      {
+        "overall_accuracy": 0.8428,
+        "recall_c": 0.5166994106090373,
+        "precision_c": 0.6383495145631068,
+        "accuracy_other": 0.8797595190380761,
+        "strength": 0.5
+      }
+    ],
+    "best_strength": 0.05,
+    "best_dev_accuracy": 0.8758,
+    "holdout_accuracy": 0.8768,
+    "holdout_recall_c": 0.592156862745098,
+    "holdout_precision_c": 0.760705289672544,
+    "holdout_accuracy_other": 0.9091314031180401,
+    "bootstrap": {
+      "base_accuracy": 0.8794,
+      "edited_accuracy": 0.8768,
+      "gain": -0.0025999999999999357,
+      "ci_low": -0.005800000000000027,
+      "ci_high": 0.0008000000000000229,
+      "ci_includes_zero": true,
+      "n_resamples": 2000,
+      "p_value": 0.522
+    },
+    "numbers_changed": 128
+  }
+}
